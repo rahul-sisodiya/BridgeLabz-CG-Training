@@ -27,8 +27,16 @@
 | [11. University Scores and Honors](src/Day3/Questions.txt#L37) | [Java solution](src/Day3/UniversityEndingScoreAndHonorsStandingConverterScenario.java) |
 | [12. Tiered Water Billing](src/Day3/Questions.txt#L54) | [Java solution](src/Day3/WaterSupplyMeterTieredCommercialBillScenario.java) |
 
-## Run an exercise
+## Day 4
 
+| Question | Solution |
+| --- | --- |
+| [13. Minimum Notes and Coins for Exact Change](src/Day4/Questions.txt#L1) | [Java solution](src/Day4/ChangeCoinAndNoteMinimumBreakdown.java) |
+| [14. Train Arrival Time](src/Day4/Questions.txt#L19) | [Java solution](src/Day4/TrainArrivalTimeAdditionWithDayWrap.java) |
+| [15. Parcel Delivery Priority](src/Day4/Questions.txt#L36) | [Java solution](src/Day4/ParcelDeliveryPriorityLaneScoreAssigner.java) |
+| [16. Spiral Warehouse Shelf Walk](src/Day4/Questions.txt#L55) | [Java solution](src/Day4/WarehouseShelfWalk.java) |
+
+## Run an exercise
 
 ### IntelliJ IDEA
 
