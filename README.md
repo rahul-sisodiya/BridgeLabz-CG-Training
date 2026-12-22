@@ -29,11 +29,10 @@
 
 ## Run an exercise
 
-Use **JDK 27**.
 
 ### IntelliJ IDEA
 
-Open the project, select JDK 27 as the Project SDK, and run the exercise's `main` method.
+Open the project and run the exercise's `main` method.
 
 ### Terminal
 
